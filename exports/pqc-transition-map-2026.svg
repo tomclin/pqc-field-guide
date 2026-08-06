@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<style>:root{color-scheme:light dark;--paper:#F7F6F2;--surface:#FFFFFF;--surface-muted:#EFEEE9;--surface-subtle:#FBFAF7;--ink:#17263B;--soft:#3D4A5C;--mist:#8F99A6;--teal:#2E7D6B;--seal:#B5432E;--hair:#D9D6CE;--on-accent:#FDFBF7;--m-production:#1E8E3E;--m-selected:#E8A000;--m-research:#3B78D8;--m-planned:#8F99A6}@media (prefers-color-scheme:dark){:root{--paper:#14181F;--surface:#1C222B;--surface-muted:#222A34;--surface-subtle:#192028;--ink:#E8E5DE;--soft:#B4BCC7;--mist:#7E8894;--teal:#4FA893;--seal:#D4664F;--hair:#2A3038;--on-accent:#16100E;--m-production:#57B87A;--m-selected:#D9A94E;--m-research:#7FA9F0;--m-planned:#7E8894}}@media print{:root{color-scheme:only light;--paper:#F7F6F2;--surface:#FFFFFF;--surface-muted:#EFEEE9;--surface-subtle:#FBFAF7;--ink:#17263B;--soft:#3D4A5C;--mist:#8F99A6;--teal:#2E7D6B;--seal:#B5432E;--hair:#D9D6CE;--on-accent:#FDFBF7;--m-production:#1E8E3E;--m-selected:#E8A000;--m-research:#3B78D8;--m-planned:#8F99A6}}text{font-family:'Noto Sans TC',sans-serif}</style>
+<title id="title">Post-Quantum Cryptography Transition Map 2026</title><desc id="desc">A semantic vector map from standards and algorithms through hardware, platforms, sectors, timeline, migration, lessons, executive questions, and a blank readiness scorecard.</desc>
+<rect width="1920" height="1080" fill="var(--paper)"/>
+<text x="40" y="54" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="38" font-weight="400" text-anchor="start"><tspan x="40" dy="0">Post-Quantum Cryptography Transition Map · 2026</tspan></text>
+<text x="40" y="84" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="17" font-weight="700" text-anchor="start"><tspan x="40" dy="0">From Standards to Enterprise Readiness</tspan></text>
+<text x="1880" y="55" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="end"><tspan x="1880" dy="0">ARCHIVAL VECTOR MASTER</tspan></text>
+<text x="1880" y="81" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="400" text-anchor="end"><tspan x="1880" dy="0">Reviewed 6 August 2026</tspan></text>
+<rect x="40" y="112" width="1300" height="34" fill="var(--ink)"/>
+<text x="690" y="135" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="700" text-anchor="middle"><tspan x="690" dy="0">PQC ECOSYSTEM VALUE CHAIN · WHO DOES WHAT</tspan></text>
+<rect x="40" y="146" width="260" height="286" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<text x="54" y="170" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="54" dy="0">01 · Rules</tspan></text>
+<text x="54" y="200" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="21" font-weight="400" text-anchor="start"><tspan x="54" dy="0">Standards &amp; policy</tspan></text>
+<text x="54" y="242" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="54" dy="0">Standards bodies</tspan></text>
+<text x="54" y="261" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="54" dy="0">NIST · IETF · ISO/IEC · ETSI</tspan></text>
+<text x="54" y="282" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="54" dy="0">Policy &amp; guidance</tspan></text>
+<text x="54" y="301" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="54" dy="0">NSA · CNSA 2.0 · European Commission</tspan><tspan x="54" dy="12.389999999999999">· ENISA</tspan></text>
+<path d="M289 126h22m-8-6 8 6-8 6" fill="none" stroke="var(--teal)" stroke-width="1.5"/>
+<rect x="300" y="146" width="260" height="286" rx="0" fill="var(--surface-subtle)" stroke="var(--hair)"/>
+<text x="314" y="170" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="314" dy="0">02 · Primitives</tspan></text>
+<text x="314" y="200" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="21" font-weight="400" text-anchor="start"><tspan x="314" dy="0">Algorithms &amp; libraries</tspan></text>
+<text x="314" y="242" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="314" dy="0">NIST standards</tspan></text>
+<text x="314" y="261" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="314" dy="0">ML-KEM · FIPS 203 · ML-DSA · FIPS</tspan><tspan x="314" dy="12.389999999999999">204 · SLH-DSA · FIPS 205</tspan></text>
+<text x="314" y="295" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="314" dy="0">Standards track</tspan></text>
+<text x="314" y="314" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="314" dy="0">FN-DSA · draft · HQC · selected ·</tspan><tspan x="314" dy="12.389999999999999">Additional signatures · evaluation</tspan></text>
+<text x="314" y="348" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="314" dy="0">Libraries &amp; specialists</tspan></text>
+<text x="314" y="367" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="314" dy="0">OpenSSL · BoringSSL · Open Quantum</tspan><tspan x="314" dy="12.389999999999999">Safe · liboqs · PQShield · QuSecure</tspan><tspan x="314" dy="12.389999999999999">· ISARA · evolutionQ</tspan></text>
+<path d="M549 126h22m-8-6 8 6-8 6" fill="none" stroke="var(--teal)" stroke-width="1.5"/>
+<rect x="560" y="146" width="260" height="286" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<text x="574" y="170" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="574" dy="0">03 · Trust</tspan></text>
+<text x="574" y="200" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="21" font-weight="400" text-anchor="start"><tspan x="574" dy="0">Hardware &amp; root of</tspan><tspan x="574" dy="22.68">trust</tspan></text>
+<text x="574" y="242" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="574" dy="0">Compute</tspan></text>
+<text x="574" y="261" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="574" dy="0">Intel · AMD · Arm · FPGA</tspan><tspan x="574" dy="12.389999999999999">acceleration</tspan></text>
+<text x="574" y="295" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="574" dy="0">Key protection</tspan></text>
+<text x="574" y="314" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="574" dy="0">HSM · TPM · Secure element · Root of</tspan><tspan x="574" dy="12.389999999999999">trust</tspan></text>
+<text x="574" y="348" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="574" dy="0">Examples</tspan></text>
+<text x="574" y="367" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="574" dy="0">Thales · Entrust · Utimaco · Futurex</tspan><tspan x="574" dy="12.389999999999999">· Infineon · NXP ·</tspan><tspan x="574" dy="12.389999999999999">STMicroelectronics</tspan></text>
+<path d="M809 126h22m-8-6 8 6-8 6" fill="none" stroke="var(--teal)" stroke-width="1.5"/>
+<rect x="820" y="146" width="260" height="286" rx="0" fill="var(--surface-subtle)" stroke="var(--hair)"/>
+<text x="834" y="170" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="834" dy="0">04 · Delivery</tspan></text>
+<text x="834" y="200" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="21" font-weight="400" text-anchor="start"><tspan x="834" dy="0">Platforms &amp;</tspan><tspan x="834" dy="22.68">integrators</tspan></text>
+<text x="834" y="242" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="834" dy="0">Cloud &amp; edge</tspan></text>
+<text x="834" y="261" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="834" dy="0">AWS · Microsoft Azure · Google Cloud</tspan><tspan x="834" dy="12.389999999999999">· Cloudflare</tspan></text>
+<text x="834" y="295" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="834" dy="0">PKI &amp; identity</tspan></text>
+<text x="834" y="314" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="834" dy="0">DigiCert · Sectigo · Entrust ·</tspan><tspan x="834" dy="12.389999999999999">GlobalSign</tspan></text>
+<text x="834" y="348" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="834" dy="0">Systems integration</tspan></text>
+<text x="834" y="367" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="834" dy="0">IBM · Accenture · Deloitte · Kyndryl</tspan></text>
+<text x="834" y="388" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="834" dy="0">Runtime surfaces</tspan></text>
+<text x="834" y="407" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="834" dy="0">Windows · Linux · macOS · Browsers ·</tspan><tspan x="834" dy="12.389999999999999">Network appliances</tspan></text>
+<path d="M1069 126h22m-8-6 8 6-8 6" fill="none" stroke="var(--teal)" stroke-width="1.5"/>
+<rect x="1080" y="146" width="260" height="286" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<text x="1094" y="170" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1094" dy="0">05 · Outcomes</tspan></text>
+<text x="1094" y="200" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="21" font-weight="400" text-anchor="start"><tspan x="1094" dy="0">Sectors &amp; regulators</tspan></text>
+<text x="1094" y="242" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1094" dy="0">High-consequence sectors</tspan></text>
+<text x="1094" y="261" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="1094" dy="0">Government &amp; defense · Financial</tspan><tspan x="1094" dy="12.389999999999999">services · Healthcare ·</tspan><tspan x="1094" dy="12.389999999999999">Telecommunications · Energy &amp;</tspan><tspan x="1094" dy="12.389999999999999">industry</tspan></text>
+<text x="1094" y="321" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1094" dy="0">Digital systems</tspan></text>
+<text x="1094" y="340" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="1094" dy="0">Web3 &amp; distributed ledgers ·</tspan><tspan x="1094" dy="12.389999999999999">Semiconductor supply chains ·</tspan><tspan x="1094" dy="12.389999999999999">Long-lived connected products</tspan></text>
+<text x="1094" y="387" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1094" dy="0">Oversight</tspan></text>
+<text x="1094" y="406" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="400" text-anchor="start"><tspan x="1094" dy="0">Regulators · Auditors · Procurement</tspan><tspan x="1094" dy="12.389999999999999">authorities</tspan></text>
+<rect x="40" y="446" width="1300" height="30" fill="var(--ink)"/>
+<text x="54" y="467" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="54" dy="0">TECHNOLOGY MATURITY · EVIDENCE-BACKED OBJECTS</tspan></text>
+<rect x="40" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="55" cy="495" r="6" fill="var(--m-production)"/>
+<text x="68" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="68" dy="0">ML-KEM</tspan></text>
+<text x="52" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="52" dy="0">FIPS 203</tspan></text>
+<text x="52" y="564" fill="var(--m-production)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="52" dy="0">Standardized /</tspan><tspan x="52" dy="13.42">production</tspan></text>
+<text x="52" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="52" dy="0">Primary NIST</tspan><tspan x="52" dy="11.59">key-establishment</tspan><tspan x="52" dy="11.59">standard; adoption</tspan></text>
+<rect x="184.44444444444446" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="199.44444444444446" cy="495" r="6" fill="var(--m-production)"/>
+<text x="212.44444444444446" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="212.44444444444446" dy="0">ML-DSA</tspan></text>
+<text x="196.44444444444446" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="196.44444444444446" dy="0">FIPS 204</tspan></text>
+<text x="196.44444444444446" y="564" fill="var(--m-production)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="196.44444444444446" dy="0">Standardized /</tspan><tspan x="196.44444444444446" dy="13.42">production</tspan></text>
+<text x="196.44444444444446" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="196.44444444444446" dy="0">Primary NIST</tspan><tspan x="196.44444444444446" dy="11.59">digital-signature</tspan><tspan x="196.44444444444446" dy="11.59">standard; larger</tspan></text>
+<rect x="328.8888888888889" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="343.8888888888889" cy="495" r="6" fill="var(--m-production)"/>
+<text x="356.8888888888889" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="356.8888888888889" dy="0">SLH-DSA</tspan></text>
+<text x="340.8888888888889" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="340.8888888888889" dy="0">FIPS 205</tspan></text>
+<text x="340.8888888888889" y="564" fill="var(--m-production)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="340.8888888888889" dy="0">Standardized /</tspan><tspan x="340.8888888888889" dy="13.42">production</tspan></text>
+<text x="340.8888888888889" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="340.8888888888889" dy="0">Hash-based alternative</tspan><tspan x="340.8888888888889" dy="11.59">with conservative</tspan><tspan x="340.8888888888889" dy="11.59">assumptions and</tspan></text>
+<rect x="473.33333333333337" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="488.33333333333337" cy="495" r="6" fill="var(--m-selected)"/>
+<text x="501.33333333333337" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="501.33333333333337" dy="0">HQC</tspan></text>
+<text x="485.33333333333337" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="485.33333333333337" dy="0">NIST selection</tspan></text>
+<text x="485.33333333333337" y="564" fill="var(--m-selected)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="485.33333333333337" dy="0">Selected /</tspan><tspan x="485.33333333333337" dy="13.42">finalizing</tspan></text>
+<text x="485.33333333333337" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="485.33333333333337" dy="0">Selected in March 2025</tspan><tspan x="485.33333333333337" dy="11.59">to diversify key</tspan><tspan x="485.33333333333337" dy="11.59">establishment beyond</tspan></text>
+<rect x="617.7777777777778" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="632.7777777777778" cy="495" r="6" fill="var(--m-selected)"/>
+<text x="645.7777777777778" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="645.7777777777778" dy="0">FN-DSA</tspan></text>
+<text x="629.7777777777778" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="629.7777777777778" dy="0">FIPS 206 track</tspan></text>
+<text x="629.7777777777778" y="564" fill="var(--m-selected)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="629.7777777777778" dy="0">Selected /</tspan><tspan x="629.7777777777778" dy="13.42">finalizing</tspan></text>
+<text x="629.7777777777778" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="629.7777777777778" dy="0">Selected by NIST; FIPS</tspan><tspan x="629.7777777777778" dy="11.59">206 finalization</tspan><tspan x="629.7777777777778" dy="11.59">continues and</tspan></text>
+<rect x="762.2222222222223" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="777.2222222222223" cy="495" r="6" fill="var(--m-research)"/>
+<text x="790.2222222222223" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="790.2222222222223" dy="0">Additional</tspan><tspan x="790.2222222222223" dy="15.86">signatures</tspan></text>
+<text x="774.2222222222223" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="774.2222222222223" dy="0">NIST third round</tspan></text>
+<text x="774.2222222222223" y="564" fill="var(--m-research)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="774.2222222222223" dy="0">Research /</tspan><tspan x="774.2222222222223" dy="13.42">evaluation</tspan></text>
+<text x="774.2222222222223" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="774.2222222222223" dy="0">Nine candidates</tspan><tspan x="774.2222222222223" dy="11.59">entered NIST's</tspan><tspan x="774.2222222222223" dy="11.59">third-round evaluation</tspan></text>
+<rect x="906.6666666666667" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="921.6666666666667" cy="495" r="6" fill="var(--m-research)"/>
+<text x="934.6666666666667" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="934.6666666666667" dy="0">liboqs</tspan></text>
+<text x="918.6666666666667" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="918.6666666666667" dy="0">OQS project</tspan><tspan x="918.6666666666667" dy="12.2">guidance</tspan></text>
+<text x="918.6666666666667" y="564" fill="var(--m-research)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="918.6666666666667" dy="0">Research /</tspan><tspan x="918.6666666666667" dy="13.42">prototyping</tspan></text>
+<text x="918.6666666666667" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="918.6666666666667" dy="0">Useful for research</tspan><tspan x="918.6666666666667" dy="11.59">and prototyping, but</tspan><tspan x="918.6666666666667" dy="11.59">OQS does not recommend</tspan></text>
+<rect x="1051.1111111111113" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="1066.1111111111113" cy="495" r="6" fill="var(--m-production)"/>
+<text x="1079.1111111111113" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="1079.1111111111113" dy="0">Hybrid TLS</tspan></text>
+<text x="1063.1111111111113" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="1063.1111111111113" dy="0">Documented</tspan><tspan x="1063.1111111111113" dy="12.2">deployments</tspan></text>
+<text x="1063.1111111111113" y="564" fill="var(--m-production)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1063.1111111111113" dy="0">Standardized /</tspan><tspan x="1063.1111111111113" dy="13.42">production</tspan></text>
+<text x="1063.1111111111113" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1063.1111111111113" dy="0">Hybrid ML-KEM key</tspan><tspan x="1063.1111111111113" dy="11.59">establishment is</tspan><tspan x="1063.1111111111113" dy="11.59">documented by major</tspan></text>
+<rect x="1195.5555555555557" y="476" width="144.44444444444446" height="150" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<circle cx="1210.5555555555557" cy="495" r="6" fill="var(--m-planned)"/>
+<text x="1223.5555555555557" y="500" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="1223.5555555555557" dy="0">2035+</tspan><tspan x="1223.5555555555557" dy="15.86">transition</tspan></text>
+<text x="1207.5555555555557" y="534" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="start"><tspan x="1207.5555555555557" dy="0">Roadmaps and</tspan><tspan x="1207.5555555555557" dy="12.2">objectives</tspan></text>
+<text x="1207.5555555555557" y="564" fill="var(--m-planned)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1207.5555555555557" dy="0">Planned / future</tspan></text>
+<text x="1207.5555555555557" y="589" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1207.5555555555557" dy="0">Long-range retirement</tspan><tspan x="1207.5555555555557" dy="11.59">and transition</tspan><tspan x="1207.5555555555557" dy="11.59">outcomes remain</tspan></text>
+<rect x="40" y="642" width="650" height="258" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<rect x="40" y="642" width="650" height="30" fill="var(--ink)"/>
+<text x="54" y="663" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="54" dy="0">ENTERPRISE MIGRATION · HOW</tspan></text>
+<circle cx="77" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="77" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="77" dy="0">01</tspan></text>
+<text x="77" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="77" dy="0">Discover</tspan></text>
+<text x="77" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="77" dy="0">Find</tspan><tspan x="77" dy="11.59">cryptography</tspan><tspan x="77" dy="11.59">across code,</tspan><tspan x="77" dy="11.59">infrastructure,</tspan></text>
+<path d="M98 719h42m-7-5 7 5-7 5" fill="none" stroke="var(--teal)"/>
+<circle cx="166" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="166" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="166" dy="0">02</tspan></text>
+<text x="166" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="166" dy="0">Assess risk</tspan></text>
+<text x="166" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="166" dy="0">Prioritize by</tspan><tspan x="166" dy="11.59">data lifetime,</tspan><tspan x="166" dy="11.59">exposure,</tspan><tspan x="166" dy="11.59">algorithm, key</tspan></text>
+<path d="M187 719h42m-7-5 7 5-7 5" fill="none" stroke="var(--teal)"/>
+<circle cx="255" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="255" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="255" dy="0">03</tspan></text>
+<text x="255" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="255" dy="0">Prioritize</tspan></text>
+<text x="255" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="255" dy="0">Sequence the</tspan><tspan x="255" dy="11.59">combinations</tspan><tspan x="255" dy="11.59">of high</tspan><tspan x="255" dy="11.59">consequence,</tspan></text>
+<path d="M276 719h42m-7-5 7 5-7 5" fill="none" stroke="var(--teal)"/>
+<circle cx="344" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="344" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="344" dy="0">04</tspan></text>
+<text x="344" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="344" dy="0">Build</tspan><tspan x="344" dy="13.42">agility</tspan></text>
+<text x="344" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="344" dy="0">Separate</tspan><tspan x="344" dy="11.59">cryptographic</tspan><tspan x="344" dy="11.59">policy from</tspan><tspan x="344" dy="11.59">business logic</tspan></text>
+<path d="M365 719h42m-7-5 7 5-7 5" fill="none" stroke="var(--teal)"/>
+<circle cx="433" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="433" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="433" dy="0">05</tspan></text>
+<text x="433" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="433" dy="0">Deploy</tspan><tspan x="433" dy="13.42">hybrid</tspan></text>
+<text x="433" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="433" dy="0">Where</tspan><tspan x="433" dy="11.59">appropriate,</tspan><tspan x="433" dy="11.59">combine</tspan><tspan x="433" dy="11.59">traditional</tspan></text>
+<path d="M454 719h42m-7-5 7 5-7 5" fill="none" stroke="var(--teal)"/>
+<circle cx="522" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="522" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="522" dy="0">06</tspan></text>
+<text x="522" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="522" dy="0">Adopt pure</tspan><tspan x="522" dy="13.42">PQC</tspan></text>
+<text x="522" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="522" dy="0">Move to</tspan><tspan x="522" dy="11.59">approved</tspan><tspan x="522" dy="11.59">PQ-only</tspan><tspan x="522" dy="11.59">profiles when</tspan></text>
+<path d="M543 719h42m-7-5 7 5-7 5" fill="none" stroke="var(--teal)"/>
+<circle cx="611" cy="719" r="19" fill="var(--surface-muted)" stroke="var(--mist)"/>
+<text x="611" y="724" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="10" font-weight="700" text-anchor="middle"><tspan x="611" dy="0">07</tspan></text>
+<text x="611" y="759" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="611" dy="0">Monitor</tspan></text>
+<text x="611" y="796" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="middle"><tspan x="611" dy="0">Track</tspan><tspan x="611" dy="11.59">cryptanalysis,</tspan><tspan x="611" dy="11.59">standards,</tspan><tspan x="611" dy="11.59">inventory</tspan></text>
+<text x="54" y="882" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="54" dy="0">Core capabilities: inventory · PKI modernization · crypto agility · supply chain · testing ·</tspan><tspan x="54" dy="13.42">governance</tspan></text>
+<rect x="706" y="642" width="284" height="258" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<rect x="706" y="642" width="284" height="30" fill="var(--ink)"/>
+<text x="720" y="663" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="720" dy="0">LESSONS LEARNED</tspan></text>
+<circle cx="724" cy="692" r="7" fill="var(--surface-muted)" stroke="var(--teal)"/>
+<text x="740" y="696" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="740" dy="0">SIKE was broken</tspan></text>
+<text x="740" y="710" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="8.5" font-weight="400" text-anchor="start"><tspan x="740" dy="0">A leading candidate can fail quickly. Portfolio</tspan></text>
+<circle cx="724" cy="724" r="7" fill="var(--surface-muted)" stroke="var(--teal)"/>
+<text x="740" y="728" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="740" dy="0">Harvest happens before Q-day</tspan></text>
+<text x="740" y="742" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="8.5" font-weight="400" text-anchor="start"><tspan x="740" dy="0">Data with long confidentiality life can be</tspan></text>
+<circle cx="724" cy="756" r="7" fill="var(--surface-muted)" stroke="var(--teal)"/>
+<text x="740" y="760" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="740" dy="0">Implementations can leak</tspan></text>
+<text x="740" y="774" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="8.5" font-weight="400" text-anchor="start"><tspan x="740" dy="0">Timing, power, faults, randomness, and error</tspan></text>
+<circle cx="724" cy="788" r="7" fill="var(--surface-muted)" stroke="var(--teal)"/>
+<text x="740" y="792" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="740" dy="0">Integration is the hard part</tspan></text>
+<text x="740" y="806" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="8.5" font-weight="400" text-anchor="start"><tspan x="740" dy="0">Certificates, protocols, packets, HSMs, clients,</tspan></text>
+<circle cx="724" cy="820" r="7" fill="var(--surface-muted)" stroke="var(--teal)"/>
+<text x="740" y="824" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="740" dy="0">Lock-in raises replacement cost</tspan></text>
+<text x="740" y="838" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="8.5" font-weight="400" text-anchor="start"><tspan x="740" dy="0">Opaque vendor profiles and proprietary APIs slow</tspan></text>
+<circle cx="724" cy="852" r="7" fill="var(--surface-muted)" stroke="var(--teal)"/>
+<text x="740" y="856" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="740" dy="0">Algorithms have lifecycles</tspan></text>
+<text x="740" y="870" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="8.5" font-weight="400" text-anchor="start"><tspan x="740" dy="0">Expect revisions, new profiles, and eventual</tspan></text>
+<rect x="1006" y="642" width="334" height="258" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<rect x="1006" y="642" width="334" height="30" fill="var(--ink)"/>
+<text x="1020" y="663" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="1020" dy="0">FIVE EXECUTIVE QUESTIONS</tspan></text>
+<rect x="1020" y="682" width="25" height="25" fill="var(--teal)"/>
+<text x="1032.5" y="700" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="1032.5" dy="0">1</tspan></text>
+<text x="1056" y="698" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1056" dy="0">How long must our data remain confidential?</tspan></text>
+<rect x="1020" y="720" width="25" height="25" fill="var(--teal)"/>
+<text x="1032.5" y="738" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="1032.5" dy="0">2</tspan></text>
+<text x="1056" y="736" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1056" dy="0">Where is cryptography used today—and which</tspan><tspan x="1056" dy="12.81">systems or suppliers can we not see?</tspan></text>
+<rect x="1020" y="758" width="25" height="25" fill="var(--teal)"/>
+<text x="1032.5" y="776" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="1032.5" dy="0">3</tspan></text>
+<text x="1056" y="774" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1056" dy="0">Is our inventory complete enough to drive</tspan><tspan x="1056" dy="12.81">decisions and prove coverage?</tspan></text>
+<rect x="1020" y="796" width="25" height="25" fill="var(--teal)"/>
+<text x="1032.5" y="814" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="1032.5" dy="0">4</tspan></text>
+<text x="1056" y="812" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1056" dy="0">How expensive is replacing today’s</tspan><tspan x="1056" dy="12.81">cryptography in each critical path?</tspan></text>
+<rect x="1020" y="834" width="25" height="25" fill="var(--teal)"/>
+<text x="1032.5" y="852" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="middle"><tspan x="1032.5" dy="0">5</tspan></text>
+<text x="1056" y="850" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1056" dy="0">What risks and irreversible costs grow if</tspan><tspan x="1056" dy="12.81">we wait another year?</tspan></text>
+<rect x="1360" y="112" width="520" height="34" fill="var(--ink)"/>
+<text x="1620" y="135" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="700" text-anchor="middle"><tspan x="1620" dy="0">GLOBAL TRANSITION TIMELINE · WHEN</tspan></text>
+<rect x="1360" y="146" width="520" height="480" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<line x1="1412" y1="171" x2="1412" y2="599" stroke="var(--hair)"/>
+<circle cx="1412" cy="174" r="22" fill="var(--m-production)" stroke="none"/>
+<text x="1412" y="179" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="middle"><tspan x="1412" dy="0">2024</tspan></text>
+<text x="1446" y="164" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1446" dy="0">Foundation</tspan></text>
+<text x="1446" y="182" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">US · NIST publishes FIPS 203, 204, and 205.</tspan></text>
+<text x="1446" y="196" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">EU · Commission recommends a coordinated EU transition roadmap.</tspan></text>
+<text x="1446" y="210" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">Industry · Chrome moves desktop TLS/QUIC to hybrid ML-KEM; providers</tspan></text>
+<circle cx="1412" cy="239" r="22" fill="var(--m-selected)" stroke="none"/>
+<text x="1412" y="244" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="middle"><tspan x="1412" dy="0">2025</tspan></text>
+<text x="1446" y="229" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1446" dy="0">Coordination</tspan></text>
+<text x="1446" y="247" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">US · NIST selects HQC to diversify key establishment.</tspan></text>
+<text x="1446" y="261" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">EU · Member States and the Commission publish the coordinated</tspan></text>
+<text x="1446" y="275" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">Industry · Libraries, clouds, and network providers expand</tspan></text>
+<circle cx="1412" cy="304" r="22" fill="var(--m-research)" stroke="none"/>
+<text x="1412" y="309" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="middle"><tspan x="1412" dy="0">2026</tspan></text>
+<text x="1446" y="294" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1446" dy="0">Execution horizon</tspan></text>
+<text x="1446" y="312" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">US · Migration guidance, protocol profiles, validation, and additional</tspan></text>
+<text x="1446" y="326" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">EU · Member-State planning moves from awareness toward inventories,</tspan></text>
+<text x="1446" y="340" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">Industry · Product maturity remains uneven: verify exact versions,</tspan></text>
+<circle cx="1412" cy="369" r="22" fill="var(--m-planned)" stroke="var(--mist)"/>
+<text x="1412" y="374" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="middle"><tspan x="1412" dy="0">2030</tspan></text>
+<text x="1446" y="359" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1446" dy="0">Major target window</tspan></text>
+<text x="1446" y="377" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">US · CNSA 2.0 transition milestones affect national-security products</tspan></text>
+<text x="1446" y="391" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">EU · High-risk use cases are expected to be prioritized under</tspan></text>
+<text x="1446" y="405" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">Industry · Long-lifecycle systems procured today must be designed for</tspan></text>
+<circle cx="1412" cy="434" r="22" fill="var(--m-planned)" stroke="var(--mist)"/>
+<text x="1412" y="439" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="middle"><tspan x="1412" dy="0">2033</tspan></text>
+<text x="1446" y="424" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1446" dy="0">Retirement pressure</tspan></text>
+<text x="1446" y="442" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">US · Some CNSA 2.0 timelines target exclusive use and retirement of</tspan></text>
+<text x="1446" y="456" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">EU · National plans should be converging on retirement, not just</tspan></text>
+<text x="1446" y="470" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">Industry · Legacy exceptions become governance, supply-chain, and</tspan></text>
+<circle cx="1412" cy="499" r="22" fill="var(--m-planned)" stroke="var(--mist)"/>
+<text x="1412" y="504" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="middle"><tspan x="1412" dy="0">2035+</tspan></text>
+<text x="1446" y="489" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="700" text-anchor="start"><tspan x="1446" dy="0">Sustained agility</tspan></text>
+<text x="1446" y="507" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">US · National-security transition objectives extend to remaining</tspan></text>
+<text x="1446" y="521" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">EU · Full transition depends on sector, asset lifetime, and national</tspan></text>
+<text x="1446" y="535" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="start"><tspan x="1446" dy="0">Industry · PQC is an operating model: monitor cryptanalysis, rotate</tspan></text>
+<rect x="1360" y="642" width="520" height="30" fill="var(--ink)"/>
+<text x="1374" y="663" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="1374" dy="0">ENTERPRISE READINESS · BLANK WORKSHEET</tspan></text>
+<rect x="1360" y="672" width="520" height="228" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
+<text x="1376" y="695" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Cryptographic inventory</tspan></text>
+<text x="1858" y="695" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="703" x2="1864" y2="703" stroke="var(--hair)"/>
+<text x="1376" y="718" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Data-lifetime risk</tspan></text>
+<text x="1858" y="718" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="726" x2="1864" y2="726" stroke="var(--hair)"/>
+<text x="1376" y="741" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Crypto agility</tspan></text>
+<text x="1858" y="741" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="749" x2="1864" y2="749" stroke="var(--hair)"/>
+<text x="1376" y="764" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">PKI modernization</tspan></text>
+<text x="1858" y="764" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="772" x2="1864" y2="772" stroke="var(--hair)"/>
+<text x="1376" y="787" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Hybrid deployment</tspan></text>
+<text x="1858" y="787" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="795" x2="1864" y2="795" stroke="var(--hair)"/>
+<text x="1376" y="810" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Hardware readiness</tspan></text>
+<text x="1858" y="810" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="818" x2="1864" y2="818" stroke="var(--hair)"/>
+<text x="1376" y="833" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Supply-chain readiness</tspan></text>
+<text x="1858" y="833" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<line x1="1374" y1="841" x2="1864" y2="841" stroke="var(--hair)"/>
+<text x="1376" y="856" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="10.5" font-weight="600" text-anchor="start"><tspan x="1376" dy="0">Governance &amp; compliance</tspan></text>
+<text x="1858" y="856" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">□ □ □ □ □</tspan></text>
+<text x="1376" y="884" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="700" text-anchor="start"><tspan x="1376" dy="0">Overall readiness</tspan></text>
+<text x="1858" y="884" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="18" font-weight="400" text-anchor="end"><tspan x="1858" dy="0">____ / 100</tspan></text>
+<rect x="40" y="918" width="1840" height="110" rx="0" fill="var(--surface-muted)" stroke="var(--hair)"/>
+<text x="64" y="946" fill="var(--seal)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="start"><tspan x="64" dy="0">THE QUESTION THAT MATTERS MOST</tspan></text>
+<text x="64" y="984" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="27" font-weight="400" text-anchor="start"><tspan x="64" dy="0">How much will it cost—and how long will it take—to replace cryptography again?</tspan></text>
+<text x="64" y="1016" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="700" text-anchor="start"><tspan x="64" dy="0">Crypto agility—not any individual algorithm—is the enduring architectural objective.</tspan></text>
+<text x="1856" y="1016" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="9.5" font-weight="400" text-anchor="end"><tspan x="1856" dy="0">Sources: NIST · NSA · European Commission · ENISA · IETF · ETSI · Open Quantum Safe · first-party engineering reports</tspan></text>
+<text x="40" y="1052" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="400" text-anchor="start"><tspan x="40" dy="0">All text is native SVG. Company names are plain text; no unverified or traced logos are used.</tspan></text>
+<text x="1880" y="1052" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="11" font-weight="400" text-anchor="end"><tspan x="1880" dy="0">pqc-transition-map-2026.svg</tspan></text>
+</svg>
