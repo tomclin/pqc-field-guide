@@ -5,7 +5,7 @@
 <text x="40" y="54" fill="var(--ink)" font-family="'Noto Sans TC', sans-serif" font-size="38" font-weight="400" text-anchor="start"><tspan x="40" dy="0">Post-Quantum Cryptography Transition Map · 2026</tspan></text>
 <text x="40" y="84" fill="var(--teal)" font-family="'Noto Sans TC', sans-serif" font-size="17" font-weight="700" text-anchor="start"><tspan x="40" dy="0">From Standards to Enterprise Readiness</tspan></text>
 <text x="1880" y="55" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="12" font-weight="700" text-anchor="end"><tspan x="1880" dy="0">ARCHIVAL VECTOR MASTER</tspan></text>
-<text x="1880" y="81" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="400" text-anchor="end"><tspan x="1880" dy="0">Reviewed 6 August 2026</tspan></text>
+<text x="1880" y="81" fill="var(--soft)" font-family="'Noto Sans TC', sans-serif" font-size="13" font-weight="400" text-anchor="end"><tspan x="1880" dy="0">U.S./EU timeline reviewed 13 December 2026</tspan></text>
 <rect x="40" y="112" width="1300" height="34" fill="var(--ink)"/>
 <text x="690" y="135" fill="var(--on-accent)" font-family="'Noto Sans TC', sans-serif" font-size="14" font-weight="700" text-anchor="middle"><tspan x="690" dy="0">PQC ECOSYSTEM VALUE CHAIN · WHO DOES WHAT</tspan></text>
 <rect x="40" y="146" width="260" height="286" rx="0" fill="var(--on-accent)" stroke="var(--hair)"/>
